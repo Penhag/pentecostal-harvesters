@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#32106b">
+  <title>Pentecostal Harvesters Assemblies of God</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="mark">PH</div><div><strong>PENTECOSTAL HARVESTERS</strong><small>ASSEMBLIES OF GOD · KASOA CP – ROMAN</small></div></div>
+    <button id="logoutBtn" class="btn outline hidden">Sign out</button>
+  </header>
+
+  <main>
+    <section id="welcome" class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">WELCOME TO OUR CHURCH</p>
+        <h1>Growing in faith.<br><span>Serving with purpose.</span></h1>
+        <p class="lead">Welcome to Pentecostal Harvesters Assemblies of God. Join us as we worship, grow and serve together.</p>
+        <div class="service"><b>Sunday Worship</b><span>7:30 AM – 11:00 AM</span></div>
+        <p class="pastor">Lead Pastor: REV. BENJAMIN K. CRENTSIL</p>
+      </div>
+      <div class="hero-card"><div class="cross">✝</div><h2>Jesus Christ<br>the same yesterday,<br>today and forever.</h2><p>Hebrews 13:8</p></div>
+    </section>
+
+    <section class="contact-strip">
+      <span>Kasoa CP – Roman, Ghana</span>
+      <a href="tel:0242541210">024 254 1210</a>
+      <a href="tel:0541513806">054 151 3806</a>
+      <a href="tel:0599960820">059 996 0820</a>
+    </section>
+
+    <section id="authPanel" class="auth-layout">
+      <div><p class="eyebrow">MEMBER PORTAL</p><h2>Church access, made simple.</h2><p>Sign in to view your member portal, or create an account to request membership access.</p>
+        <div class="notice">New accounts are assigned the <b>Member</b> role automatically. An administrator must approve or assign any elevated role.</div>
+      </div>
+      <div class="form-card">
+        <div class="tabs"><button id="loginTab" class="tab active">Sign in</button><button id="signupTab" class="tab">Register</button></div>
+        <form id="loginForm">
+          <label>Email<input id="loginEmail" type="email" autocomplete="email" required></label>
+          <label>Password<input id="loginPassword" type="password" autocomplete="current-password" required></label>
+          <button class="btn primary" type="submit">Sign in</button>
+        </form>
+        <form id="signupForm" class="hidden">
+          <label>Full name<input id="signupName" type="text" required></label>
+          <label>Phone number<input id="signupPhone" type="tel"></label>
+          <label>Email<input id="signupEmail" type="email" required></label>
+          <label>Password<input id="signupPassword" type="password" minlength="8" required></label>
+          <button class="btn primary" type="submit">Create account</button>
+        </form>
+        <p id="authMessage" class="message" role="status"></p>
+      </div>
+    </section>
+
+    <section id="dashboard" class="hidden">
+      <div class="dash-heading"><div><p class="eyebrow">CHURCH MANAGEMENT</p><h2 id="hello">Dashboard</h2><p id="roleLabel" class="muted"></p></div><span class="badge">Secure member area</span></div>
+      <div id="stats" class="stats">
+        <article class="stat"><span>Total members</span><strong id="memberCount">—</strong></article>
+        <article class="stat"><span>Pastors</span><strong id="pastorCount">—</strong></article>
+        <article class="stat"><span>Attendance records</span><strong id="attendanceCount">—</strong></article>
+        <article class="stat"><span>Departments</span><strong id="departmentCount">—</strong></article>
+      </div>
+      <div class="dash-grid">
+        <section class="panel"><h3>My profile</h3><p id="profileDetails" class="muted">Loading profile…</p></section>
+        <section class="panel staff-only hidden"><h3>Record attendance</h3>
+          <form id="attendanceForm" class="compact">
+            <label>Service name<input id="serviceName" value="Sunday Worship" required></label>
+            <div class="two"><label>Members present<input id="present" type="number" min="0" value="0" required></label><label>Visitors<input id="visitors" type="number" min="0" value="0" required></label></div>
+            <button class="btn primary" type="submit">Save attendance</button>
+          </form><p id="attendanceMessage" class="message"></p>
+        </section>
+        <section class="panel staff-only hidden"><h3>Add department / ministry</h3>
+          <form id="departmentForm" class="compact"><label>Department name<input id="departmentName" required></label><label>Description<input id="departmentDescription"></label><button class="btn primary" type="submit">Add department</button></form>
+          <p id="departmentMessage" class="message"></p>
+        </section>
+        <section class="panel"><h3>Departments & ministries</h3><ul id="departmentList" class="item-list"><li>Loading…</li></ul></section>
+        <section class="panel"><h3>Upcoming programmes</h3><ul id="eventList" class="item-list"><li>Loading…</li></ul></section>
+      </div>
+      <p class="footnote">Finance, prayer requests, SMS, digital membership cards and member approval workflows will be added in later phases. Do not use this starter for financial recordkeeping yet.</p>
+    </section>
+  </main>
+  <footer><b>Pentecostal Harvesters Assemblies of God</b><span>Kasoa CP – Roman, Ghana</span><span>Sunday Worship · 7:30 AM – 11:00 AM</span></footer>
+  <script src="config.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
